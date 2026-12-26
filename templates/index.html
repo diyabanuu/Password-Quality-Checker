@@ -29,6 +29,9 @@
     <button type="button" id="togglePassword">
         Show
     </button>
+    <button type="button" id="copyPassword">
+    Copy
+</button>
 </div>
 
             <button type="submit">Check Password</button>
@@ -77,6 +80,19 @@
         }
 
     });
+    const copyButton = document.getElementById("copyPassword");
+
+copyButton.addEventListener("click", function () {
+
+    navigator.clipboard.writeText(passwordInput.value);
+
+    copyButton.textContent = "Copied!";
+
+    setTimeout(function () {
+        copyButton.textContent = "Copy";
+    }, 2000);
+
+});
 </script>
 </body>
 </html>
