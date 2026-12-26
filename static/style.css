@@ -1,0 +1,101 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #F5F2FA;
+    color: #342746;
+}
+
+.container {
+    max-width: 650px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 50px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(60, 40, 80, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #342746;
+    font-size: 28px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #81758E;
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #DED4E9;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #73558D;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background-color: #73558D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5D4276;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 18px;
+    background-color: #F1EAF7;
+    border-radius: 10px;
+}
+
+.result h2 {
+    color: #73558D;
+}
+
+.result li {
+    margin-bottom: 8px;
+    color: #665773;
+}
+.password-field {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.password-field input {
+    flex: 1;
+    min-width: 0;
+}
+
+.password-field button {
+    width: auto;
+    margin-top: 0;
+    padding: 13px 20px;
+}

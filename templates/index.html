@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Password Quality Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Quality Checker</h1>
+
+        <p class="subtitle">
+            Check the strength of your password
+        </p>
+
+        <form method="POST">
+
+            <label>Enter your password:</label>
+
+            <div class="password-field">
+    <input type="password" name="password"
+           id="password"
+           placeholder="Enter password" required>
+
+    <button type="button" id="togglePassword">
+        Show
+    </button>
+</div>
+
+            <button type="submit">Check Password</button>
+
+        </form>
+
+        {% if strength %}
+
+            <div class="result">
+
+                <h2>Password Strength: {{ strength }}</h2>
+
+                {% if suggestions %}
+
+                    <h3>Suggestions to improve your password:</h3>
+
+                    <ul>
+                        {% for suggestion in suggestions %}
+                            <li>{{ suggestion }}</li>
+                        {% endfor %}
+                    </ul>
+
+                {% else %}
+
+                    <p>Excellent! Your password meets all requirements.</p>
+
+                {% endif %}
+
+            </div>
+
+        {% endif %}
+
+    </div>
+<script>
+    const passwordInput = document.getElementById("password");
+    const toggleButton = document.getElementById("togglePassword");
+
+    toggleButton.addEventListener("click", function () {
+
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            toggleButton.textContent = "Hide";
+        } else {
+            passwordInput.type = "password";
+            toggleButton.textContent = "Show";
+        }
+
+    });
+</script>
+</body>
+</html>
