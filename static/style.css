@@ -12,10 +12,10 @@ body {
 }
 
 .container {
-    max-width: 650px;
     width: 90%;
+    max-width: 850px;
     margin: 60px auto;
-    padding: 50px;
+    padding: 55px;
     background-color: white;
     border-radius: 20px;
     box-shadow: 0 8px 30px rgba(60, 40, 80, 0.08);
@@ -24,8 +24,9 @@ body {
 h1 {
     text-align: center;
     color: #342746;
-    font-size: 28px;
+    font-size: 34px;
 }
+
 
 .subtitle {
     text-align: center;
@@ -41,11 +42,10 @@ label {
 
 input {
     width: 100%;
-    padding: 13px;
+    padding: 16px;
     border: 1px solid #DED4E9;
     border-radius: 8px;
-    font-size: 15px;
-    outline: none;
+    font-size: 17px;
 }
 
 input:focus {
